@@ -8,6 +8,7 @@ Constructor options
 
 - [confusables](../wiki/Options#confusables)
 - [data](../wiki/Options#data)
+- [maxCacheSize](../wiki/Options#maxcachesize)
 - [placeholder](../wiki/Options#placeholder)
 - [spaceChars](../wiki/Options#spacechars)
 - [specialChars](../wiki/Options#specialchars)
@@ -26,7 +27,7 @@ List of dictionary ids to apply transformations from [confusables](https://githu
 
 #### Defined in
 
-[index.ts:82](https://github.com/alexzel/bad-words-next/blob/9a2d21a/src/index.ts#L82)
+[index.ts:83](https://github.com/alexzel/bad-words-next/blob/f28f132/src/index.ts#L83)
 
 ___
 
@@ -38,7 +39,23 @@ Dictionary data
 
 #### Defined in
 
-[index.ts:56](https://github.com/alexzel/bad-words-next/blob/9a2d21a/src/index.ts#L56)
+[index.ts:57](https://github.com/alexzel/bad-words-next/blob/f28f132/src/index.ts#L57)
+
+___
+
+### maxCacheSize
+
+• `Optional` **maxCacheSize**: `number`
+
+Max cache items to store
+
+**`Default Value`**
+
+100
+
+#### Defined in
+
+[index.ts:90](https://github.com/alexzel/bad-words-next/blob/f28f132/src/index.ts#L90)
 
 ___
 
@@ -54,7 +71,7 @@ Filter placeholder
 
 #### Defined in
 
-[index.ts:63](https://github.com/alexzel/bad-words-next/blob/9a2d21a/src/index.ts#L63)
+[index.ts:64](https://github.com/alexzel/bad-words-next/blob/f28f132/src/index.ts#L64)
 
 ___
 
@@ -70,7 +87,7 @@ Pseudo space chars, a list of values for `_` symbol replacement in a dictionary 
 
 #### Defined in
 
-[index.ts:76](https://github.com/alexzel/bad-words-next/blob/9a2d21a/src/index.ts#L76)
+[index.ts:77](https://github.com/alexzel/bad-words-next/blob/f28f132/src/index.ts#L77)
 
 ___
 
@@ -86,4 +103,4 @@ Special chars to allow on start and end of a word
 
 #### Defined in
 
-[index.ts:70](https://github.com/alexzel/bad-words-next/blob/9a2d21a/src/index.ts#L70)
+[index.ts:71](https://github.com/alexzel/bad-words-next/blob/f28f132/src/index.ts#L71)
