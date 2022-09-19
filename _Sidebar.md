@@ -1,3 +1,3 @@
-## bad-words-next - v1.0.7
+## bad-words-next - v1.1.0
 
 - [Home](../wiki/Home)
