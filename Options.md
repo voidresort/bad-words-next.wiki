@@ -23,11 +23,11 @@ List of dictionary ids to apply transformations from [confusables](https://githu
 
 **`Default Value`**
 
-<code>['en', 'es', 'de']</code>
+<code>['en', 'es', 'de', 'ru_lat']</code>
 
 #### Defined in
 
-[index.ts:76](https://github.com/alexzel/bad-words-next/blob/df10c61/src/index.ts#L76)
+[index.ts:84](https://github.com/alexzel/bad-words-next/blob/20bb0da/src/index.ts#L84)
 
 ___
 
@@ -39,7 +39,7 @@ Dictionary data
 
 #### Defined in
 
-[index.ts:50](https://github.com/alexzel/bad-words-next/blob/df10c61/src/index.ts#L50)
+[index.ts:58](https://github.com/alexzel/bad-words-next/blob/20bb0da/src/index.ts#L58)
 
 ___
 
@@ -55,7 +55,7 @@ Max items to store in cache
 
 #### Defined in
 
-[index.ts:83](https://github.com/alexzel/bad-words-next/blob/df10c61/src/index.ts#L83)
+[index.ts:91](https://github.com/alexzel/bad-words-next/blob/20bb0da/src/index.ts#L91)
 
 ___
 
@@ -71,7 +71,7 @@ Filter placeholder
 
 #### Defined in
 
-[index.ts:57](https://github.com/alexzel/bad-words-next/blob/df10c61/src/index.ts#L57)
+[index.ts:65](https://github.com/alexzel/bad-words-next/blob/20bb0da/src/index.ts#L65)
 
 ___
 
@@ -87,7 +87,7 @@ Pseudo space chars, a list of values for `_` symbol replacement in a dictionary 
 
 #### Defined in
 
-[index.ts:70](https://github.com/alexzel/bad-words-next/blob/df10c61/src/index.ts#L70)
+[index.ts:78](https://github.com/alexzel/bad-words-next/blob/20bb0da/src/index.ts#L78)
 
 ___
 
@@ -103,4 +103,4 @@ Special chars to allow on start and/or end of a word
 
 #### Defined in
 
-[index.ts:64](https://github.com/alexzel/bad-words-next/blob/df10c61/src/index.ts#L64)
+[index.ts:72](https://github.com/alexzel/bad-words-next/blob/20bb0da/src/index.ts#L72)
