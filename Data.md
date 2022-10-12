@@ -20,7 +20,7 @@ Unique dictionary ID
 
 #### Defined in
 
-[index.ts:35](https://github.com/alexzel/bad-words-next/blob/20bb0da/src/index.ts#L35)
+[index.ts:35](https://github.com/alexzel/bad-words-next/blob/74835eb/src/index.ts#L35)
 
 ___
 
@@ -32,7 +32,7 @@ Lookalike homoglyphs map
 
 #### Defined in
 
-[index.ts:47](https://github.com/alexzel/bad-words-next/blob/20bb0da/src/index.ts#L47)
+[index.ts:47](https://github.com/alexzel/bad-words-next/blob/74835eb/src/index.ts#L47)
 
 ___
 
@@ -44,4 +44,4 @@ Words list
 
 #### Defined in
 
-[index.ts:41](https://github.com/alexzel/bad-words-next/blob/20bb0da/src/index.ts#L41)
+[index.ts:41](https://github.com/alexzel/bad-words-next/blob/74835eb/src/index.ts#L41)
