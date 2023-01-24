@@ -1,4 +1,4 @@
-# bad-words-next - v1.3.7
+# bad-words-next - v1.3.8
 
 ## Table of contents
 
