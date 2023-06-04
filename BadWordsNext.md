@@ -30,7 +30,7 @@ Create an instance of BadWordsNext class
 
 #### Defined in
 
-[index.ts:180](https://github.com/alexzel/bad-words-next/blob/8ba7c01/src/index.ts#L180)
+[index.ts:180](https://github.com/alexzel/bad-words-next/blob/6afec6a/src/index.ts#L180)
 
 ## Methods
 
@@ -52,7 +52,7 @@ Add dictionary data for bad words filtering and detection
 
 #### Defined in
 
-[index.ts:203](https://github.com/alexzel/bad-words-next/blob/8ba7c01/src/index.ts#L203)
+[index.ts:203](https://github.com/alexzel/bad-words-next/blob/6afec6a/src/index.ts#L203)
 
 ___
 
@@ -74,7 +74,7 @@ Check whether the input string contains bad words or not
 
 #### Defined in
 
-[index.ts:294](https://github.com/alexzel/bad-words-next/blob/8ba7c01/src/index.ts#L294)
+[index.ts:294](https://github.com/alexzel/bad-words-next/blob/6afec6a/src/index.ts#L294)
 
 ___
 
@@ -97,4 +97,4 @@ Filter bad words in the input string and replace them with a placeholder
 
 #### Defined in
 
-[index.ts:310](https://github.com/alexzel/bad-words-next/blob/8ba7c01/src/index.ts#L310)
+[index.ts:310](https://github.com/alexzel/bad-words-next/blob/6afec6a/src/index.ts#L310)
