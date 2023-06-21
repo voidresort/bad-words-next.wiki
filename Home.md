@@ -1,4 +1,4 @@
-# bad-words-next - v2.1.0
+# bad-words-next - v2.2.0
 
 ## Table of contents
 
@@ -14,6 +14,7 @@
 ### Type Aliases
 
 - [Lookalike](../wiki/Home#lookalike)
+- [PlaceholderMode](../wiki/Home#placeholdermode)
 
 ## Type Aliases
 
@@ -25,4 +26,16 @@ Simple key-value object for homoglyphs conversion
 
 #### Defined in
 
-[index.ts:21](https://github.com/alexzel/bad-words-next/blob/6afec6a/src/index.ts#L21)
+[index.ts:21](https://github.com/alexzel/bad-words-next/blob/6245fd5/src/index.ts#L21)
+
+___
+
+### PlaceholderMode
+
+Ƭ **PlaceholderMode**: ``"repeat"`` \| ``"replace"``
+
+Placeholder mode to either replace with or repeat the placeholder
+
+#### Defined in
+
+[index.ts:27](https://github.com/alexzel/bad-words-next/blob/6245fd5/src/index.ts#L27)
