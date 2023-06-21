@@ -28,7 +28,7 @@ List of dictionary ids to apply transformations from [confusables](https://githu
 
 #### Defined in
 
-[index.ts:93](https://github.com/alexzel/bad-words-next/blob/6245fd5/src/index.ts#L93)
+[index.ts:93](https://github.com/alexzel/bad-words-next/blob/0ecb4df/src/index.ts#L93)
 
 ___
 
@@ -40,7 +40,7 @@ Dictionary data
 
 #### Defined in
 
-[index.ts:60](https://github.com/alexzel/bad-words-next/blob/6245fd5/src/index.ts#L60)
+[index.ts:60](https://github.com/alexzel/bad-words-next/blob/0ecb4df/src/index.ts#L60)
 
 ___
 
@@ -56,7 +56,7 @@ Max items to store in cache
 
 #### Defined in
 
-[index.ts:100](https://github.com/alexzel/bad-words-next/blob/6245fd5/src/index.ts#L100)
+[index.ts:100](https://github.com/alexzel/bad-words-next/blob/0ecb4df/src/index.ts#L100)
 
 ___
 
@@ -72,7 +72,7 @@ Filter placeholder
 
 #### Defined in
 
-[index.ts:67](https://github.com/alexzel/bad-words-next/blob/6245fd5/src/index.ts#L67)
+[index.ts:67](https://github.com/alexzel/bad-words-next/blob/0ecb4df/src/index.ts#L67)
 
 ___
 
@@ -88,7 +88,7 @@ Placeholder mode to either replace with or repeat the placeholder
 
 #### Defined in
 
-[index.ts:74](https://github.com/alexzel/bad-words-next/blob/6245fd5/src/index.ts#L74)
+[index.ts:74](https://github.com/alexzel/bad-words-next/blob/0ecb4df/src/index.ts#L74)
 
 ___
 
@@ -104,7 +104,7 @@ Pseudo space chars, a list of values for `_` symbol replacement in a dictionary 
 
 #### Defined in
 
-[index.ts:87](https://github.com/alexzel/bad-words-next/blob/6245fd5/src/index.ts#L87)
+[index.ts:87](https://github.com/alexzel/bad-words-next/blob/0ecb4df/src/index.ts#L87)
 
 ___
 
@@ -120,4 +120,4 @@ Special chars to allow on start and/or end of a word
 
 #### Defined in
 
-[index.ts:81](https://github.com/alexzel/bad-words-next/blob/6245fd5/src/index.ts#L81)
+[index.ts:81](https://github.com/alexzel/bad-words-next/blob/0ecb4df/src/index.ts#L81)
