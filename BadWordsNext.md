@@ -8,6 +8,10 @@ Main library class implementing profanity filtering and detection
 
 - [constructor](../wiki/BadWordsNext#constructor)
 
+### Properties
+
+- [exclusionsRegexps](../wiki/BadWordsNext#exclusionsregexps)
+
 ### Methods
 
 - [add](../wiki/BadWordsNext#add)
@@ -30,7 +34,19 @@ Create an instance of BadWordsNext class
 
 #### Defined in
 
-[index.ts:195](https://github.com/alexzel/bad-words-next/blob/0ecb4df/src/index.ts#L195)
+[index.ts:207](https://github.com/alexzel/bad-words-next/blob/79ecf16/src/index.ts#L207)
+
+## Properties
+
+### exclusionsRegexps
+
+• **exclusionsRegexps**: `RegExp`[]
+
+Prepared regexps for exclusions
+
+#### Defined in
+
+[index.ts:179](https://github.com/alexzel/bad-words-next/blob/79ecf16/src/index.ts#L179)
 
 ## Methods
 
@@ -52,21 +68,21 @@ Add dictionary data for bad words filtering and detection
 
 #### Defined in
 
-[index.ts:218](https://github.com/alexzel/bad-words-next/blob/0ecb4df/src/index.ts#L218)
+[index.ts:242](https://github.com/alexzel/bad-words-next/blob/79ecf16/src/index.ts#L242)
 
 ___
 
 ### check
 
-▸ **check**(`str`): `boolean`
+▸ **check**(`word`): `boolean`
 
-Check whether the input string contains bad words or not
+Check whether the particular word is bad or not
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `str` | `string` |
+| `word` | `string` |
 
 #### Returns
 
@@ -74,7 +90,7 @@ Check whether the input string contains bad words or not
 
 #### Defined in
 
-[index.ts:309](https://github.com/alexzel/bad-words-next/blob/0ecb4df/src/index.ts#L309)
+[index.ts:351](https://github.com/alexzel/bad-words-next/blob/79ecf16/src/index.ts#L351)
 
 ___
 
@@ -97,4 +113,4 @@ Filter bad words in the input string and replace them with a placeholder
 
 #### Defined in
 
-[index.ts:325](https://github.com/alexzel/bad-words-next/blob/0ecb4df/src/index.ts#L325)
+[index.ts:390](https://github.com/alexzel/bad-words-next/blob/79ecf16/src/index.ts#L390)
