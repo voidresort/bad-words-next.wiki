@@ -1,4 +1,4 @@
-# bad-words-next - v3.1.1
+# bad-words-next - v3.2.0
 
 ## Table of contents
 
@@ -26,7 +26,7 @@ Simple key-value object for homoglyphs conversion
 
 #### Defined in
 
-[index.ts:41](https://github.com/alexzel/bad-words-next/blob/e3f9f12/src/index.ts#L41)
+[index.ts:41](https://github.com/voidresort/bad-words-next/blob/ebe8a01/src/index.ts#L41)
 
 ___
 
@@ -38,4 +38,4 @@ Placeholder mode to either replace with or repeat the placeholder
 
 #### Defined in
 
-[index.ts:47](https://github.com/alexzel/bad-words-next/blob/e3f9f12/src/index.ts#L47)
+[index.ts:47](https://github.com/voidresort/bad-words-next/blob/ebe8a01/src/index.ts#L47)

@@ -29,7 +29,7 @@ List of dictionary ids to apply transformations from [confusables](https://githu
 
 #### Defined in
 
-[index.ts:113](https://github.com/alexzel/bad-words-next/blob/e3f9f12/src/index.ts#L113)
+[index.ts:113](https://github.com/voidresort/bad-words-next/blob/ebe8a01/src/index.ts#L113)
 
 ___
 
@@ -41,7 +41,7 @@ Dictionary data
 
 #### Defined in
 
-[index.ts:80](https://github.com/alexzel/bad-words-next/blob/e3f9f12/src/index.ts#L80)
+[index.ts:80](https://github.com/voidresort/bad-words-next/blob/ebe8a01/src/index.ts#L80)
 
 ___
 
@@ -53,7 +53,7 @@ The list of exclusions
 
 #### Defined in
 
-[index.ts:125](https://github.com/alexzel/bad-words-next/blob/e3f9f12/src/index.ts#L125)
+[index.ts:125](https://github.com/voidresort/bad-words-next/blob/ebe8a01/src/index.ts#L125)
 
 ___
 
@@ -69,7 +69,7 @@ Max items to store in the internal cache
 
 #### Defined in
 
-[index.ts:120](https://github.com/alexzel/bad-words-next/blob/e3f9f12/src/index.ts#L120)
+[index.ts:120](https://github.com/voidresort/bad-words-next/blob/ebe8a01/src/index.ts#L120)
 
 ___
 
@@ -85,7 +85,7 @@ Filter placeholder
 
 #### Defined in
 
-[index.ts:87](https://github.com/alexzel/bad-words-next/blob/e3f9f12/src/index.ts#L87)
+[index.ts:87](https://github.com/voidresort/bad-words-next/blob/ebe8a01/src/index.ts#L87)
 
 ___
 
@@ -101,7 +101,7 @@ Placeholder mode to either replace with or repeat the placeholder
 
 #### Defined in
 
-[index.ts:94](https://github.com/alexzel/bad-words-next/blob/e3f9f12/src/index.ts#L94)
+[index.ts:94](https://github.com/voidresort/bad-words-next/blob/ebe8a01/src/index.ts#L94)
 
 ___
 
@@ -117,7 +117,7 @@ Pseudo space chars, a list of values for `_` symbol replacement in a dictionary 
 
 #### Defined in
 
-[index.ts:107](https://github.com/alexzel/bad-words-next/blob/e3f9f12/src/index.ts#L107)
+[index.ts:107](https://github.com/voidresort/bad-words-next/blob/ebe8a01/src/index.ts#L107)
 
 ___
 
@@ -133,4 +133,4 @@ Special chars to allow on start and/or end of a word
 
 #### Defined in
 
-[index.ts:101](https://github.com/alexzel/bad-words-next/blob/e3f9f12/src/index.ts#L101)
+[index.ts:101](https://github.com/voidresort/bad-words-next/blob/ebe8a01/src/index.ts#L101)
